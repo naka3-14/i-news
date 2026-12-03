@@ -1,6 +1,15 @@
 [
   {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
+    "source": "Al Jazeera Iran",
+    "title": "Iran war updates: Tanker attacked in Hormuz as energy threats continue",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination",
+    "category": "ホルムズ海峡",
+    "importance": 5,
+    "summary": "Iran war updates: Tanker attacked in Hormuz as energy threats continue"
+  },
+  {
+    "date": "2026-12-03",
     "source": "Al Jazeera Iran",
     "title": "Is Iran carrying out double-tap attacks on Strait of Hormuz ships?",
     "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz",
@@ -9,34 +18,7 @@
     "summary": "Is Iran carrying out double-tap attacks on Strait of Hormuz ships?"
   },
   {
-    "date": "2026-12-02",
-    "source": "Al Jazeera Iran",
-    "title": "LNG tanker hit in Hormuz as Iran warns of tit-for-tat energy strikes",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "LNG tanker hit in Hormuz as Iran warns of tit-for-tat energy strikes"
-  },
-  {
-    "date": "2026-12-02",
-    "source": "Al Jazeera Iran",
-    "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-    "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says"
-  },
-  {
-    "date": "2026-12-02",
-    "source": "Al Jazeera Iran",
-    "title": "Flames rise from burning ship near Strait of Hormuz",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Flames rise from burning ship near Strait of Hormuz"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source": "Al Jazeera Iran",
     "title": "Qatar says it’s trying to revive US-Iran talks",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks",
@@ -45,16 +27,7 @@
     "summary": "Qatar says it’s trying to revive US-Iran talks"
   },
   {
-    "date": "2026-12-02",
-    "source": "Al Jazeera Iran",
-    "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-    "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source": "Al Jazeera Iran",
     "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
     "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
@@ -63,7 +36,7 @@
     "summary": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source": "Al Jazeera Iran",
     "title": "Al Jazeera visits Tehran market as currency hits record low",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low",
