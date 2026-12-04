@@ -1,12 +1,12 @@
-# Iran Daily Report - 2026-12-03
+# Iran Daily Report - 2026-12-04
 
-## 1. Iran war updates: Tanker attacked in Hormuz as energy threats continue
+## 1. Mapping attacks on ships in the Strait of Hormuz and the Gulf
+- ソース: Al Jazeera Iran
+- URL: https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war
+
+## 2. Iran war updates: Tanker attacked in Hormuz as energy threats continue
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination
-
-## 2. Is Iran carrying out double-tap attacks on Strait of Hormuz ships?
-- ソース: Al Jazeera Iran
-- URL: https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz
 
 ## 3. Qatar says it’s trying to revive US-Iran talks
 - ソース: Al Jazeera Iran
