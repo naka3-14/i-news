@@ -1,41 +1,40 @@
 {
-  "date": "2026-12-05",
-  "updated_at": "2026-12-05 12:33",
-  "headline_summary": "ホルムズ海峡での攻撃が激化し、米国のF‑16機が墜落。イランは湾岸石油輸出を脅し、米国との交渉を再開するようクアラルンプールを通じて呼びかけている。市場ではイラン通貨が過去最低を記録し、エネルギー価格への影響が懸念されている。",
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06 12:09",
+  "headline_summary": "Groq要約に失敗したため、簡易要約を表示しています。(Expecting ',' delimiter: line 1 column 739 (char 738))",
   "top_topics": [
     {
-      "title": "ホルムズ海峡攻撃の拡大",
-      "summary": "複数の船舶が攻撃され、タンカーも被害を受け、エネルギー供給への脅威が高まっている。"
+      "title": "Iran says five oil tankers on fi",
+      "summary": "Iran says five oil tankers on fire in Hormuz; Hezbollah protests in Beirut"
     },
     {
-      "title": "米国F‑16墜落",
-      "summary": "原因不明のまま墜落し、乗員は無事だが、海峡周辺の安全保障が再び注目されている。"
+      "title": "Five oil tankers catch fire in S",
+      "summary": "Five oil tankers catch fire in Strait of Hormuz, Iran says"
     },
     {
-      "title": "イランの石油輸出脅迫と交渉再開",
-      "summary": "イランは湾岸石油輸出を停止すると警告し、クアラルンプールを通じて米国との対話を再開するよう求めている。"
+      "title": "Why are attacks intensifying in ",
+      "summary": "Why are attacks intensifying in the Strait of Hormuz and what’s next?"
     }
   ],
   "impact_on_japan": [
-    "日本の石油輸入コストが上昇し、エネルギー価格の変動が国内市場に影響を与える。",
-    "海上輸送ルートの安全性が低下し、物流コストや輸送遅延が発生する可能性がある。",
-    "米国との安全保障協力が強化され、日米同盟の海上防衛体制が再評価される。"
+    "ホルムズ海峡の緊張が強まると、日本向け原油輸送が遅れ、燃料調達コストが上がりやすくなります。",
+    "原油価格が上がると、ガソリン代や電気料金に反映され、家計負担が重くなります。",
+    "中東の軍事的緊張が強まると、日本政府はエネルギー確保や邦人保護を意識した対応を迫られます。"
   ],
   "ai_forecast": [
-    "ホルムズ海峡での攻撃は短期的に増加する可能性が高く、国際的な航行警戒が続く。",
-    "イランの石油輸出脅迫は、米国の外交圧力と国際制裁の強化により、一定期間は継続するが、交渉再開の兆しが見えれば緩和される可能性がある。",
-    "日本のエネルギー政策は、代替エネルギーへの投資を加速させ、輸入依存度を低減する方向へ進む可能性がある。"
+    "ホルムズ海峡の通航条件が厳しくなると、原油と物流コストへの反応がさらに強まりそうです。",
+    "市場は停戦期待と軍事リスクの両方を織り込みながら、値動きが荒くなりやすいです。"
   ],
   "diff": {
     "new_topics": [
+      "Five oil tankers catch fire in S",
+      "Iran says five oil tankers on fi",
+      "Why are attacks intensifying in"
+    ],
+    "removed_topics": [
       "イランの石油輸出脅迫と交渉再開",
       "ホルムズ海峡攻撃の拡大",
       "米国F‑16墜落"
-    ],
-    "removed_topics": [
-      "石油輸出脅迫",
-      "船舶攻撃",
-      "通貨低下"
     ]
   }
 }

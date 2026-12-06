@@ -1,6 +1,24 @@
 [
   {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
+    "source": "Al Jazeera Iran",
+    "title": "Iran says five oil tankers on fire in Hormuz; Hezbollah protests in Beirut",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+    "category": "ホルムズ海峡",
+    "importance": 5,
+    "summary": "Iran says five oil tankers on fire in Hormuz; Hezbollah protests in Beirut"
+  },
+  {
+    "date": "2026-12-06",
+    "source": "Al Jazeera Iran",
+    "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+    "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+    "category": "ホルムズ海峡",
+    "importance": 5,
+    "summary": "Five oil tankers catch fire in Strait of Hormuz, Iran says"
+  },
+  {
+    "date": "2026-12-06",
     "source": "Al Jazeera Iran",
     "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
     "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
@@ -9,7 +27,7 @@
     "summary": "Why are attacks intensifying in the Strait of Hormuz and what’s next?"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "source": "Al Jazeera Iran",
     "title": "Mapping attacks on ships in the Strait of Hormuz and the Gulf",
     "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war",
@@ -18,16 +36,34 @@
     "summary": "Mapping attacks on ships in the Strait of Hormuz and the Gulf"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "source": "Al Jazeera Iran",
-    "title": "Iran war updates: Tanker attacked in Hormuz as energy threats continue",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination",
+    "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+    "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
     "category": "ホルムズ海峡",
-    "importance": 5,
-    "summary": "Iran war updates: Tanker attacked in Hormuz as energy threats continue"
+    "importance": 4,
+    "summary": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
+    "source": "Al Jazeera Iran",
+    "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+    "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+    "category": "ホルムズ海峡",
+    "importance": 4,
+    "summary": "US F-16 aircraft downed near Hormuz: What happened and how?"
+  },
+  {
+    "date": "2026-12-06",
+    "source": "Al Jazeera Iran",
+    "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz",
+    "category": "ホルムズ海峡",
+    "importance": 4,
+    "summary": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz"
+  },
+  {
+    "date": "2026-12-06",
     "source": "Al Jazeera Iran",
     "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
@@ -36,39 +72,12 @@
     "summary": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "source": "Al Jazeera Iran",
-    "title": "US F-16 fighter jet crashes near Strait of Hormuz; cause unknown",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "US F-16 fighter jet crashes near Strait of Hormuz; cause unknown"
-  },
-  {
-    "date": "2026-12-05",
-    "source": "Al Jazeera Iran",
-    "title": "Qatar says it’s trying to revive US-Iran talks",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks",
-    "category": "外交",
-    "importance": 3,
-    "summary": "Qatar says it’s trying to revive US-Iran talks"
-  },
-  {
-    "date": "2026-12-05",
-    "source": "Al Jazeera Iran",
-    "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
-    "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+    "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum",
     "category": "市場",
     "importance": 2,
-    "summary": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal"
-  },
-  {
-    "date": "2026-12-05",
-    "source": "Al Jazeera Iran",
-    "title": "Al Jazeera visits Tehran market as currency hits record low",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low",
-    "category": "市場",
-    "importance": 2,
-    "summary": "Al Jazeera visits Tehran market as currency hits record low"
+    "summary": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum"
   }
 ]
