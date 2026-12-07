@@ -1,15 +1,15 @@
 [
   {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "source": "Al Jazeera Iran",
-    "title": "Iran says five oil tankers on fire in Hormuz; Hezbollah protests in Beirut",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+    "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+    "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships",
     "category": "ホルムズ海峡",
     "importance": 5,
-    "summary": "Iran says five oil tankers on fire in Hormuz; Hezbollah protests in Beirut"
+    "summary": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "source": "Al Jazeera Iran",
     "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
     "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
@@ -18,25 +18,34 @@
     "summary": "Five oil tankers catch fire in Strait of Hormuz, Iran says"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "source": "Al Jazeera Iran",
-    "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
-    "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+    "title": "US military says F-16 that crashed near Hormuz hit by another US aircraft",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
     "category": "ホルムズ海峡",
-    "importance": 5,
-    "summary": "Why are attacks intensifying in the Strait of Hormuz and what’s next?"
+    "importance": 4,
+    "summary": "US military says F-16 that crashed near Hormuz hit by another US aircraft"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "source": "Al Jazeera Iran",
-    "title": "Mapping attacks on ships in the Strait of Hormuz and the Gulf",
-    "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war",
+    "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+    "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire",
     "category": "ホルムズ海峡",
-    "importance": 5,
-    "summary": "Mapping attacks on ships in the Strait of Hormuz and the Gulf"
+    "importance": 4,
+    "summary": "What brought down the US F-16 over Hormuz: Iran or friendly fire?"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
+    "source": "Al Jazeera Iran",
+    "title": "Iran war updates: Office tower hit in Riyadh; tankers on fire in Hormuz",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+    "category": "ホルムズ海峡",
+    "importance": 4,
+    "summary": "Iran war updates: Office tower hit in Riyadh; tankers on fire in Hormuz"
+  },
+  {
+    "date": "2026-12-07",
     "source": "Al Jazeera Iran",
     "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
     "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
@@ -45,34 +54,25 @@
     "summary": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "source": "Al Jazeera Iran",
-    "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-    "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "US F-16 aircraft downed near Hormuz: What happened and how?"
+    "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "Qatar’s PM says partnership with US can’t justify Iranian attacks"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "source": "Al Jazeera Iran",
-    "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz"
+    "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+    "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty",
+    "category": "制裁",
+    "importance": 3,
+    "summary": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty"
   },
   {
-    "date": "2026-12-06",
-    "source": "Al Jazeera Iran",
-    "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-    "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "source": "Al Jazeera Iran",
     "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum",

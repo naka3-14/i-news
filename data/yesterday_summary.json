@@ -1,40 +1,41 @@
 {
-  "date": "2026-12-06",
-  "updated_at": "2026-12-06 12:09",
-  "headline_summary": "Groq要約に失敗したため、簡易要約を表示しています。(Expecting ',' delimiter: line 1 column 739 (char 738))",
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07 12:20",
+  "headline_summary": "ホルムズ海峡での緊張が高まり、5隻の油タンカーが火災に見舞われ、米国F‑16が同海峡近くで墜落しました。米軍は墜落機が別の米軍機に撃墜されたと発表し、イランはオマーンの密輸業者を攻撃のカバーに利用していると主張しています。これらの事象は、国際海上輸送と米国の中東での軍事プレゼンスに対するリスクを示唆しています。",
   "top_topics": [
     {
-      "title": "Iran says five oil tankers on fi",
-      "summary": "Iran says five oil tankers on fire in Hormuz; Hezbollah protests in Beirut"
+      "title": "油タンカー火災",
+      "summary": "ホルムズ海峡で5隻の油タンカーが火災に遭い、燃料輸送に大きな影響を与えました。"
     },
     {
-      "title": "Five oil tankers catch fire in S",
-      "summary": "Five oil tankers catch fire in Strait of Hormuz, Iran says"
+      "title": "F‑16墜落事件",
+      "summary": "米国F‑16が同海峡近くで墜落し、米軍は同国機による撃墜を主張しています。"
     },
     {
-      "title": "Why are attacks intensifying in ",
-      "summary": "Why are attacks intensifying in the Strait of Hormuz and what’s next?"
+      "title": "イランの攻撃戦略",
+      "summary": "イランはオマーンの密輸業者を攻撃のカバーに利用し、制裁とブロックに対抗しています。"
     }
   ],
   "impact_on_japan": [
-    "ホルムズ海峡の緊張が強まると、日本向け原油輸送が遅れ、燃料調達コストが上がりやすくなります。",
-    "原油価格が上がると、ガソリン代や電気料金に反映され、家計負担が重くなります。",
-    "中東の軍事的緊張が強まると、日本政府はエネルギー確保や邦人保護を意識した対応を迫られます。"
+    "ホルムズ海峡での油タンカー火災は、輸入石油コストを上昇させ、国内エネルギー価格に上昇圧力をかける。",
+    "米国F‑16墜落事件は、米日同盟の中東での軍事協力に対する信頼性を疑問視させ、日米安全保障協議に影響を与える。",
+    "イランの攻撃戦略は、国際海上輸送の安全性を低下させ、日系企業の物流コストとリスク評価に影響を与える。"
   ],
   "ai_forecast": [
-    "ホルムズ海峡の通航条件が厳しくなると、原油と物流コストへの反応がさらに強まりそうです。",
-    "市場は停戦期待と軍事リスクの両方を織り込みながら、値動きが荒くなりやすいです。"
+    "ホルムズ海峡での輸送リスクが高まるため、石油輸入国は代替ルートや保険料の増加を検討する可能性がある。",
+    "米国と日本の軍事協力は、同海峡での安全保障に関する共同訓練や情報共有を強化する方向に進む可能性がある。",
+    "イランの攻撃戦略が続く場合、国際社会は制裁強化と外交的圧力を継続し、地域の緊張が長期化する可能性がある。"
   ],
   "diff": {
     "new_topics": [
+      "F‑16墜落事件",
+      "イランの攻撃戦略",
+      "油タンカー火災"
+    ],
+    "removed_topics": [
       "Five oil tankers catch fire in S",
       "Iran says five oil tankers on fi",
       "Why are attacks intensifying in"
-    ],
-    "removed_topics": [
-      "イランの石油輸出脅迫と交渉再開",
-      "ホルムズ海峡攻撃の拡大",
-      "米国F‑16墜落"
     ]
   }
 }
