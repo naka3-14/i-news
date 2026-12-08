@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Al Jazeera Iran",
     "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
     "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships",
@@ -9,7 +9,7 @@
     "summary": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Al Jazeera Iran",
     "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
     "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
@@ -18,16 +18,16 @@
     "summary": "Five oil tankers catch fire in Strait of Hormuz, Iran says"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Al Jazeera Iran",
-    "title": "US military says F-16 that crashed near Hormuz hit by another US aircraft",
+    "title": "Iran war updates: Hormuz tanker hit, over 500 Houthi sites struck in Yemen",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
     "category": "ホルムズ海峡",
     "importance": 4,
-    "summary": "US military says F-16 that crashed near Hormuz hit by another US aircraft"
+    "summary": "Iran war updates: Hormuz tanker hit, over 500 Houthi sites struck in Yemen"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Al Jazeera Iran",
     "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
     "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire",
@@ -36,7 +36,7 @@
     "summary": "What brought down the US F-16 over Hormuz: Iran or friendly fire?"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Al Jazeera Iran",
     "title": "Iran war updates: Office tower hit in Riyadh; tankers on fire in Hormuz",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
@@ -45,7 +45,7 @@
     "summary": "Iran war updates: Office tower hit in Riyadh; tankers on fire in Hormuz"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Al Jazeera Iran",
     "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
     "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
@@ -54,7 +54,25 @@
     "summary": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
+    "source": "Al Jazeera Iran",
+    "title": "Iranians fear renewed attacks despite Israel’s leadership change",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "Iranians fear renewed attacks despite Israel’s leadership change"
+  },
+  {
+    "date": "2026-12-08",
+    "source": "Al Jazeera Iran",
+    "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
+    "url": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education",
+    "category": "制裁",
+    "importance": 3,
+    "summary": "Students’ Day reminds Iranians of the cost of US sanctions on education"
+  },
+  {
+    "date": "2026-12-08",
     "source": "Al Jazeera Iran",
     "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks",
@@ -63,21 +81,12 @@
     "summary": "Qatar’s PM says partnership with US can’t justify Iranian attacks"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Al Jazeera Iran",
     "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
     "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty",
     "category": "制裁",
     "importance": 3,
     "summary": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty"
-  },
-  {
-    "date": "2026-12-07",
-    "source": "Al Jazeera Iran",
-    "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum",
-    "category": "市場",
-    "importance": 2,
-    "summary": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum"
   }
 ]

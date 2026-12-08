@@ -1,4 +1,4 @@
-# Iran Daily Report - 2026-12-07
+# Iran Daily Report - 2026-12-08
 
 ## 1. Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?
 - ソース: Al Jazeera Iran
@@ -8,7 +8,7 @@
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says
 
-## 3. US military says F-16 that crashed near Hormuz hit by another US aircraft
+## 3. Iran war updates: Hormuz tanker hit, over 500 Houthi sites struck in Yemen
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft
 
@@ -24,14 +24,18 @@
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war
 
-## 7. Qatar’s PM says partnership with US can’t justify Iranian attacks
+## 7. Iranians fear renewed attacks despite Israel’s leadership change
+- ソース: Al Jazeera Iran
+- URL: https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change
+
+## 8. Students’ Day reminds Iranians of the cost of US sanctions on education
+- ソース: Al Jazeera Iran
+- URL: https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education
+
+## 9. Qatar’s PM says partnership with US can’t justify Iranian attacks
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks
 
-## 8. Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty
+## 10. Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty
-
-## 9. Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum
-- ソース: Al Jazeera Iran
-- URL: https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum
