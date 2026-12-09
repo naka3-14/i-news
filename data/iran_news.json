@@ -1,24 +1,24 @@
 [
   {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "Al Jazeera Iran",
-    "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
-    "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships",
-    "category": "ホルムズ海峡",
+    "title": "US tightens Iran sanctions; 13 wounded in Houthi missile attack on Riyadh",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh",
+    "category": "制裁",
     "importance": 5,
-    "summary": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?"
+    "summary": "US tightens Iran sanctions; 13 wounded in Houthi missile attack on Riyadh"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "Al Jazeera Iran",
-    "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-    "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+    "title": "Former British ambassador smokes shisha at the Strait of Hormuz",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/former-british-ambassador-smokes-shisha-at-the-strait-of-hormuz",
     "category": "ホルムズ海峡",
-    "importance": 5,
-    "summary": "Five oil tankers catch fire in Strait of Hormuz, Iran says"
+    "importance": 4,
+    "summary": "Former British ambassador smokes shisha at the Strait of Hormuz"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "Al Jazeera Iran",
     "title": "Iran war updates: Hormuz tanker hit, over 500 Houthi sites struck in Yemen",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
@@ -27,7 +27,7 @@
     "summary": "Iran war updates: Hormuz tanker hit, over 500 Houthi sites struck in Yemen"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "Al Jazeera Iran",
     "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
     "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire",
@@ -36,25 +36,52 @@
     "summary": "What brought down the US F-16 over Hormuz: Iran or friendly fire?"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "Al Jazeera Iran",
-    "title": "Iran war updates: Office tower hit in Riyadh; tankers on fire in Hormuz",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Iran war updates: Office tower hit in Riyadh; tankers on fire in Hormuz"
+    "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+    "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+    "category": "制裁",
+    "importance": 3,
+    "summary": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "Al Jazeera Iran",
-    "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-    "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?"
+    "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "Can Qatar still mediate after Iran’s attack on its LNG carrier?"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
+    "source": "Al Jazeera Iran",
+    "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+    "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet",
+    "category": "制裁",
+    "importance": 3,
+    "summary": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?"
+  },
+  {
+    "date": "2026-12-09",
+    "source": "Al Jazeera Iran",
+    "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+    "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy",
+    "category": "核問題",
+    "importance": 3,
+    "summary": "Iran reaffirms nuclear red lines amid calls for diplomacy"
+  },
+  {
+    "date": "2026-12-09",
+    "source": "Al Jazeera Iran",
+    "title": "Iran war updates: US unveils new sanctions on Iran",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+    "category": "制裁",
+    "importance": 3,
+    "summary": "Iran war updates: US unveils new sanctions on Iran"
+  },
+  {
+    "date": "2026-12-09",
     "source": "Al Jazeera Iran",
     "title": "Iranians fear renewed attacks despite Israel’s leadership change",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change",
@@ -63,7 +90,7 @@
     "summary": "Iranians fear renewed attacks despite Israel’s leadership change"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "Al Jazeera Iran",
     "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
     "url": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education",
@@ -72,7 +99,16 @@
     "summary": "Students’ Day reminds Iranians of the cost of US sanctions on education"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
+    "source": "Al Jazeera Iran",
+    "title": "WATCH: Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?update=5225993",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "WATCH: Can Qatar still mediate after Iran’s attack on its LNG carrier?"
+  },
+  {
+    "date": "2026-12-09",
     "source": "Al Jazeera Iran",
     "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks",
@@ -81,12 +117,21 @@
     "summary": "Qatar’s PM says partnership with US can’t justify Iranian attacks"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "Al Jazeera Iran",
     "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
     "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty",
     "category": "制裁",
     "importance": 3,
     "summary": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty"
+  },
+  {
+    "date": "2026-12-09",
+    "source": "Al Jazeera Middle East",
+    "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
+    "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’"
   }
 ]
