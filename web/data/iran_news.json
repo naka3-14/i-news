@@ -1,6 +1,24 @@
 [
   {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
+    "source": "Al Jazeera Iran",
+    "title": "IRGC says 2 oil tankers have exploded after hitting mines in Hormuz",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+    "category": "ホルムズ海峡",
+    "importance": 5,
+    "summary": "IRGC says 2 oil tankers have exploded after hitting mines in Hormuz"
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Al Jazeera Iran",
+    "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+    "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+    "category": "ホルムズ海峡",
+    "importance": 4,
+    "summary": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know"
+  },
+  {
+    "date": "2026-12-11",
     "source": "Al Jazeera Iran",
     "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control",
@@ -9,7 +27,7 @@
     "summary": "Iran declares Strait of Hormuz will remain under its control ‘forever’"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "Al Jazeera Iran",
     "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
     "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target",
@@ -18,16 +36,7 @@
     "summary": "New US sanctions on Iran’s oil trade: What are they, whom do they target?"
   },
   {
-    "date": "2026-12-10",
-    "source": "Al Jazeera Iran",
-    "title": "Former British ambassador smokes shisha at the Strait of Hormuz",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/former-british-ambassador-smokes-shisha-at-the-strait-of-hormuz",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Former British ambassador smokes shisha at the Strait of Hormuz"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "Al Jazeera Iran",
     "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
     "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
@@ -36,7 +45,7 @@
     "summary": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "Al Jazeera Iran",
     "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier",
@@ -45,61 +54,16 @@
     "summary": "Can Qatar still mediate after Iran’s attack on its LNG carrier?"
   },
   {
-    "date": "2026-12-10",
-    "source": "Al Jazeera Iran",
-    "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-    "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet",
-    "category": "制裁",
-    "importance": 3,
-    "summary": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?"
-  },
-  {
-    "date": "2026-12-10",
-    "source": "Al Jazeera Iran",
-    "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
-    "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy",
+    "date": "2026-12-11",
+    "source": "Al Jazeera Middle East",
+    "title": "Nuclear agency chief Grossi denies calling Iran war a ‘waste of time’",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?update=5234275",
     "category": "核問題",
     "importance": 3,
-    "summary": "Iran reaffirms nuclear red lines amid calls for diplomacy"
+    "summary": "Nuclear agency chief Grossi denies calling Iran war a ‘waste of time’"
   },
   {
-    "date": "2026-12-10",
-    "source": "Al Jazeera Iran",
-    "title": "Iran war updates: US unveils new sanctions on Iran",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
-    "category": "制裁",
-    "importance": 3,
-    "summary": "Iran war updates: US unveils new sanctions on Iran"
-  },
-  {
-    "date": "2026-12-10",
-    "source": "Al Jazeera Iran",
-    "title": "Iranians fear renewed attacks despite Israel’s leadership change",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "Iranians fear renewed attacks despite Israel’s leadership change"
-  },
-  {
-    "date": "2026-12-10",
-    "source": "Al Jazeera Iran",
-    "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
-    "url": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education",
-    "category": "制裁",
-    "importance": 3,
-    "summary": "Students’ Day reminds Iranians of the cost of US sanctions on education"
-  },
-  {
-    "date": "2026-12-10",
-    "source": "Al Jazeera Middle East",
-    "title": "Probability of US military attack ‘not zero’, Iranian army spokesman says",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?update=5230938",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "Probability of US military attack ‘not zero’, Iranian army spokesman says"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "Al Jazeera Iran",
     "title": "Borders, oil, Kurdish groups on agenda as Iran FM Araghchi visits Iraq",
     "url": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups",
