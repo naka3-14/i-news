@@ -1,15 +1,15 @@
 [
   {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Al Jazeera Iran",
-    "title": "IRGC says 2 oil tankers have exploded after hitting mines in Hormuz",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+    "title": "Fierce battles as Houthis storm Taiz city; IRGC says tanker hit in Hormuz",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
     "category": "ホルムズ海峡",
-    "importance": 5,
-    "summary": "IRGC says 2 oil tankers have exploded after hitting mines in Hormuz"
+    "importance": 4,
+    "summary": "Fierce battles as Houthis storm Taiz city; IRGC says tanker hit in Hormuz"
   },
   {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Al Jazeera Iran",
     "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
@@ -18,7 +18,16 @@
     "summary": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know"
   },
   {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
+    "source": "Al Jazeera Iran",
+    "title": "Iran war updates: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+    "category": "ホルムズ海峡",
+    "importance": 4,
+    "summary": "Iran war updates: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz"
+  },
+  {
+    "date": "2026-12-12",
     "source": "Al Jazeera Iran",
     "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control",
@@ -27,7 +36,7 @@
     "summary": "Iran declares Strait of Hormuz will remain under its control ‘forever’"
   },
   {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Al Jazeera Iran",
     "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
     "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target",
@@ -36,7 +45,7 @@
     "summary": "New US sanctions on Iran’s oil trade: What are they, whom do they target?"
   },
   {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Al Jazeera Iran",
     "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
     "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
@@ -45,25 +54,7 @@
     "summary": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions"
   },
   {
-    "date": "2026-12-11",
-    "source": "Al Jazeera Iran",
-    "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "Can Qatar still mediate after Iran’s attack on its LNG carrier?"
-  },
-  {
-    "date": "2026-12-11",
-    "source": "Al Jazeera Middle East",
-    "title": "Nuclear agency chief Grossi denies calling Iran war a ‘waste of time’",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?update=5234275",
-    "category": "核問題",
-    "importance": 3,
-    "summary": "Nuclear agency chief Grossi denies calling Iran war a ‘waste of time’"
-  },
-  {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Al Jazeera Iran",
     "title": "Borders, oil, Kurdish groups on agenda as Iran FM Araghchi visits Iraq",
     "url": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups",
