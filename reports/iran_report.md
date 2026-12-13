@@ -1,8 +1,8 @@
-# Iran Daily Report - 2026-12-12
+# Iran Daily Report - 2026-12-13
 
-## 1. Fierce battles as Houthis storm Taiz city; IRGC says tanker hit in Hormuz
+## 1. Iran says more tankers hit mines in Hormuz; Houthi drone downed near Riyadh
 - ソース: Al Jazeera Iran
-- URL: https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates
+- URL: https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza
 
 ## 2. Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know
 - ソース: Al Jazeera Iran
@@ -20,9 +20,9 @@
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target
 
-## 6. An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions
+## 6. Iran war updates: 4 killed in drone attack on coastguard HQ in Yemen’s Aden
 - ソース: Al Jazeera Iran
-- URL: https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions
+- URL: https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates
 
 ## 7. Borders, oil, Kurdish groups on agenda as Iran FM Araghchi visits Iraq
 - ソース: Al Jazeera Iran
