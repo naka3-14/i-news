@@ -1,24 +1,51 @@
 [
   {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": "Al Jazeera Iran",
-    "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-    "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+    "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+    "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
     "category": "ホルムズ海峡",
     "importance": 4,
-    "summary": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know"
+    "summary": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": "Al Jazeera Iran",
-    "title": "Iran war updates: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+    "title": "IRGC accuses US of pressuring ship owners to risk transiting Hormuz",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
     "category": "ホルムズ海峡",
     "importance": 4,
-    "summary": "Iran war updates: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz"
+    "summary": "IRGC accuses US of pressuring ship owners to risk transiting Hormuz"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
+    "source": "Al Jazeera Iran",
+    "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+    "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+    "category": "制裁",
+    "importance": 4,
+    "summary": "EU imposes new sanctions on Iran citing supermarket hacks"
+  },
+  {
+    "date": "2026-12-15",
+    "source": "Al Jazeera Iran",
+    "title": "Iran war updates: Tehran says eight tankers strike mines in Hormuz Strait",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
+    "category": "ホルムズ海峡",
+    "importance": 4,
+    "summary": "Iran war updates: Tehran says eight tankers strike mines in Hormuz Strait"
+  },
+  {
+    "date": "2026-12-15",
+    "source": "Al Jazeera Iran",
+    "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’"
+  },
+  {
+    "date": "2026-12-15",
     "source": "Al Jazeera Iran",
     "title": "Iran claims drone attack on Kuwaiti airbase",
     "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
@@ -27,34 +54,16 @@
     "summary": "Iran claims drone attack on Kuwaiti airbase"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": "Al Jazeera Iran",
-    "title": "Iran attacks Kuwait as Trump says US may go on ‘offensive’ to ‘finish’ war",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
-    "category": "軍事",
+    "title": "US senator calls for ceasefire to end Iran war",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?update=5242999",
+    "category": "外交",
     "importance": 3,
-    "summary": "Iran attacks Kuwait as Trump says US may go on ‘offensive’ to ‘finish’ war"
+    "summary": "US senator calls for ceasefire to end Iran war"
   },
   {
-    "date": "2026-12-14",
-    "source": "Al Jazeera Iran",
-    "title": "Iran war updates: 4 killed in drone attack on coastguard HQ in Yemen’s Aden",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "Iran war updates: 4 killed in drone attack on coastguard HQ in Yemen’s Aden"
-  },
-  {
-    "date": "2026-12-14",
-    "source": "Al Jazeera Middle East",
-    "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": "Al Jazeera Iran",
     "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
     "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports",
