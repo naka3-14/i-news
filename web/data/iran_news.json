@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "Al Jazeera Iran",
     "title": "Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
@@ -9,7 +9,7 @@
     "summary": "Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh"
   },
   {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "Al Jazeera Iran",
     "title": "Who’s in control of the Strait of Hormuz?",
     "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz",
@@ -18,7 +18,7 @@
     "summary": "Who’s in control of the Strait of Hormuz?"
   },
   {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "Al Jazeera Iran",
     "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
     "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
@@ -27,7 +27,7 @@
     "summary": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz"
   },
   {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "Al Jazeera Iran",
     "title": "EU imposes new sanctions on Iran citing supermarket hacks",
     "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
@@ -36,39 +36,21 @@
     "summary": "EU imposes new sanctions on Iran citing supermarket hacks"
   },
   {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "Al Jazeera Iran",
-    "title": "Iran war updates: Tehran says eight tankers strike mines in Hormuz Strait",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Iran war updates: Tehran says eight tankers strike mines in Hormuz Strait"
+    "title": "Why have sanctions failed to make Iran and Russia back down?",
+    "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down",
+    "category": "制裁",
+    "importance": 3,
+    "summary": "Why have sanctions failed to make Iran and Russia back down?"
   },
   {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "Al Jazeera Iran",
     "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant",
     "category": "軍事",
     "importance": 3,
     "summary": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’"
-  },
-  {
-    "date": "2026-12-16",
-    "source": "Al Jazeera Iran",
-    "title": "Iran claims drone attack on Kuwaiti airbase",
-    "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "Iran claims drone attack on Kuwaiti airbase"
-  },
-  {
-    "date": "2026-12-16",
-    "source": "Al Jazeera Iran",
-    "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
-    "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports",
-    "category": "市場",
-    "importance": 2,
-    "summary": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports"
   }
 ]
