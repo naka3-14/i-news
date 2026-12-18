@@ -1,15 +1,15 @@
 [
   {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "Al Jazeera Iran",
-    "title": "Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
+    "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
     "category": "ホルムズ海峡",
-    "importance": 5,
-    "summary": "Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh"
+    "importance": 4,
+    "summary": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?"
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "Al Jazeera Iran",
     "title": "Who’s in control of the Strait of Hormuz?",
     "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz",
@@ -18,7 +18,7 @@
     "summary": "Who’s in control of the Strait of Hormuz?"
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "Al Jazeera Iran",
     "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
     "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
@@ -27,16 +27,25 @@
     "summary": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz"
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "Al Jazeera Iran",
-    "title": "EU imposes new sanctions on Iran citing supermarket hacks",
-    "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
-    "category": "制裁",
-    "importance": 4,
-    "summary": "EU imposes new sanctions on Iran citing supermarket hacks"
+    "title": "Iran attacks most tankers in single day since start of war",
+    "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "Iran attacks most tankers in single day since start of war"
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
+    "source": "Al Jazeera Iran",
+    "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
+    "url": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks",
+    "category": "外交",
+    "importance": 3,
+    "summary": "How did an alleged ‘conman’ become a go-between in US-Iran talks?"
+  },
+  {
+    "date": "2026-12-18",
     "source": "Al Jazeera Iran",
     "title": "Why have sanctions failed to make Iran and Russia back down?",
     "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down",
@@ -45,12 +54,12 @@
     "summary": "Why have sanctions failed to make Iran and Russia back down?"
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "Al Jazeera Iran",
-    "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’"
+    "title": "Iran hits at least eight oil tankers in record daily tally since war began",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+    "category": "市場",
+    "importance": 2,
+    "summary": "Iran hits at least eight oil tankers in record daily tally since war began"
   }
 ]
