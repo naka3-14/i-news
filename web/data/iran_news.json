@@ -1,15 +1,6 @@
 [
   {
-    "date": "2026-12-20",
-    "source": "Al Jazeera Iran",
-    "title": "Iran warns US of ‘greater’ risks if war resumes; 4 tankers ablaze in Hormuz",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Iran warns US of ‘greater’ risks if war resumes; 4 tankers ablaze in Hormuz"
-  },
-  {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "source": "Al Jazeera Iran",
     "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
@@ -18,7 +9,7 @@
     "summary": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?"
   },
   {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "source": "Al Jazeera Iran",
     "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
     "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
@@ -27,39 +18,30 @@
     "summary": "How long can US hold out in Hormuz as Iran pushes back against blockade?"
   },
   {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "source": "Al Jazeera Iran",
-    "title": "Iran war updates: IRGC says 2 tankers on fire in Hormuz, Houthis hit Jazan",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Iran war updates: IRGC says 2 tankers on fire in Hormuz, Houthis hit Jazan"
-  },
-  {
-    "date": "2026-12-20",
-    "source": "Al Jazeera Iran",
-    "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-    "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?"
-  },
-  {
-    "date": "2026-12-20",
-    "source": "Al Jazeera Iran",
-    "title": "Iran attacks most tankers in single day since start of war",
-    "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-    "category": "軍事",
+    "title": "Iranians will not kneel, despite ‘immense pressure’ of sanctions, says Araghchi",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?update=5264020",
+    "category": "制裁",
     "importance": 3,
-    "summary": "Iran attacks most tankers in single day since start of war"
+    "summary": "Iranians will not kneel, despite ‘immense pressure’ of sanctions, says Araghchi"
   },
   {
-    "date": "2026-12-20",
-    "source": "Al Jazeera Iran",
-    "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-    "url": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks",
-    "category": "外交",
+    "date": "2026-12-21",
+    "source": "Al Jazeera Middle East",
+    "title": "Araghchi says Iranians will not kneel despite ‘harsh, burdensome’ sanctions",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+    "category": "制裁",
     "importance": 3,
-    "summary": "How did an alleged ‘conman’ become a go-between in US-Iran talks?"
+    "summary": "Araghchi says Iranians will not kneel despite ‘harsh, burdensome’ sanctions"
+  },
+  {
+    "date": "2026-12-21",
+    "source": "Al Jazeera Iran",
+    "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+    "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+    "category": "市場",
+    "importance": 2,
+    "summary": "Who is Iran’s new oil minister, Hamid Bovard?"
   }
 ]
