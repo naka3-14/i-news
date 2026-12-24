@@ -1,16 +1,16 @@
-# Iran Daily Report - 2026-12-23
+# Iran Daily Report - 2026-12-24
 
-## 1. Two more ships attacked in Hormuz as Iran remains defiant
+## 1. Houthi drones launched at Riyadh downed as tankers hit sea mines in Hormuz
 - ソース: Al Jazeera Iran
-- URL: https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant
+- URL: https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz
 
-## 2. Mapping every ship to cross the Strait of Hormuz since the Iran war began External Link This article will be opened in a new browser window
-- ソース: Al Jazeera Iran
-- URL: https://interactive.aljazeera.com/aje/2026/hormuz-every-ship/?utm_source=aljazeera.com&utm_medium=website&utm_campaign=ucms
-
-## 3. IRGC says four Iranians killed in Iraq attack, vows ‘harsh response’ to US
+## 2. Iran war updates: Strikes target Yemen’s Sanaa as tankers burn in Hormuz
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response
+
+## 3. Trump holds talks with Israel’s Eisenkot on Iran, Gaza and Syria
+- ソース: Al Jazeera Iran
+- URL: https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran
 
 ## 4. Mystery drone attack kills one Iraqi and three Iranians: What do we know?
 - ソース: Al Jazeera Iran
