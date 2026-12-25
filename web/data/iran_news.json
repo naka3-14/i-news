@@ -1,15 +1,24 @@
 [
   {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "source": "Al Jazeera Iran",
-    "title": "Houthi drones launched at Riyadh downed as tankers hit sea mines in Hormuz",
+    "title": "Iran says 14 vessels hit mines in Hormuz over two days, US disputes claim",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+    "category": "ホルムズ海峡",
+    "importance": 4,
+    "summary": "Iran says 14 vessels hit mines in Hormuz over two days, US disputes claim"
+  },
+  {
+    "date": "2026-12-25",
+    "source": "Al Jazeera Iran",
+    "title": "Iran war updates: 3 ships explode in Hormuz as Iran claims downed US drones",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
     "category": "ホルムズ海峡",
     "importance": 4,
-    "summary": "Houthi drones launched at Riyadh downed as tankers hit sea mines in Hormuz"
+    "summary": "Iran war updates: 3 ships explode in Hormuz as Iran claims downed US drones"
   },
   {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "source": "Al Jazeera Iran",
     "title": "Iran war updates: Strikes target Yemen’s Sanaa as tankers burn in Hormuz",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
@@ -18,7 +27,16 @@
     "summary": "Iran war updates: Strikes target Yemen’s Sanaa as tankers burn in Hormuz"
   },
   {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
+    "source": "Al Jazeera Iran",
+    "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+    "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "In call with Macron, Iranian president rejects cyberattack accusations"
+  },
+  {
+    "date": "2026-12-25",
     "source": "Al Jazeera Iran",
     "title": "Trump holds talks with Israel’s Eisenkot on Iran, Gaza and Syria",
     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
@@ -27,30 +45,12 @@
     "summary": "Trump holds talks with Israel’s Eisenkot on Iran, Gaza and Syria"
   },
   {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "source": "Al Jazeera Iran",
     "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
     "category": "軍事",
     "importance": 3,
     "summary": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?"
-  },
-  {
-    "date": "2026-12-24",
-    "source": "Al Jazeera Iran",
-    "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-    "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site"
-  },
-  {
-    "date": "2026-12-24",
-    "source": "Al Jazeera Iran",
-    "title": "Sirens sound as Kuwait comes under Iranian attack",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "Sirens sound as Kuwait comes under Iranian attack"
   }
 ]
