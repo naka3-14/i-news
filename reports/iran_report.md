@@ -1,8 +1,8 @@
-# Iran Daily Report - 2026-12-25
+# Iran Daily Report - 2026-12-26
 
-## 1. Iran says 14 vessels hit mines in Hormuz over two days, US disputes claim
+## 1. Air strike hits ship at Yemen fuel port; tankers strike mines near Hormuz
 - ソース: Al Jazeera Iran
-- URL: https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz
+- URL: https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port
 
 ## 2. Iran war updates: 3 ships explode in Hormuz as Iran claims downed US drones
 - ソース: Al Jazeera Iran
@@ -12,14 +12,18 @@
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response
 
-## 4. In call with Macron, Iranian president rejects cyberattack accusations
+## 4. Iran war updates: Iraqi armed group claims Kuwait drone attack
+- ソース: Al Jazeera Iran
+- URL: https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz
+
+## 5. In call with Macron, Iranian president rejects cyberattack accusations
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations
 
-## 5. Trump holds talks with Israel’s Eisenkot on Iran, Gaza and Syria
+## 6. Trump holds talks with Israel’s Eisenkot on Iran, Gaza and Syria
 - ソース: Al Jazeera Iran
 - URL: https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran
 
-## 6. Mystery drone attack kills one Iraqi and three Iranians: What do we know?
+## 7. How is Iran exporting oil despite the US naval blockade?
 - ソース: Al Jazeera Iran
-- URL: https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know
+- URL: https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade

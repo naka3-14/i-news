@@ -1,15 +1,15 @@
 [
   {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "Al Jazeera Iran",
-    "title": "Iran says 14 vessels hit mines in Hormuz over two days, US disputes claim",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+    "title": "Air strike hits ship at Yemen fuel port; tankers strike mines near Hormuz",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
     "category": "ホルムズ海峡",
     "importance": 4,
-    "summary": "Iran says 14 vessels hit mines in Hormuz over two days, US disputes claim"
+    "summary": "Air strike hits ship at Yemen fuel port; tankers strike mines near Hormuz"
   },
   {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "Al Jazeera Iran",
     "title": "Iran war updates: 3 ships explode in Hormuz as Iran claims downed US drones",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
@@ -18,7 +18,7 @@
     "summary": "Iran war updates: 3 ships explode in Hormuz as Iran claims downed US drones"
   },
   {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "Al Jazeera Iran",
     "title": "Iran war updates: Strikes target Yemen’s Sanaa as tankers burn in Hormuz",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
@@ -27,7 +27,16 @@
     "summary": "Iran war updates: Strikes target Yemen’s Sanaa as tankers burn in Hormuz"
   },
   {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
+    "source": "Al Jazeera Iran",
+    "title": "Iran war updates: Iraqi armed group claims Kuwait drone attack",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "Iran war updates: Iraqi armed group claims Kuwait drone attack"
+  },
+  {
+    "date": "2026-12-26",
     "source": "Al Jazeera Iran",
     "title": "In call with Macron, Iranian president rejects cyberattack accusations",
     "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
@@ -36,7 +45,7 @@
     "summary": "In call with Macron, Iranian president rejects cyberattack accusations"
   },
   {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "Al Jazeera Iran",
     "title": "Trump holds talks with Israel’s Eisenkot on Iran, Gaza and Syria",
     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
@@ -45,12 +54,12 @@
     "summary": "Trump holds talks with Israel’s Eisenkot on Iran, Gaza and Syria"
   },
   {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "source": "Al Jazeera Iran",
-    "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-    "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?"
+    "title": "How is Iran exporting oil despite the US naval blockade?",
+    "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
+    "category": "市場",
+    "importance": 2,
+    "summary": "How is Iran exporting oil despite the US naval blockade?"
   }
 ]
