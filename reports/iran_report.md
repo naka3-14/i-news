@@ -1,12 +1,12 @@
-# Iran Daily Report - 2026-12-27
+# Iran Daily Report - 2026-12-28
 
-## 1. Iran says oil tanker ablaze after sea mine collision in Hormuz
-- ソース: Al Jazeera Middle East
-- URL: https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz
-
-## 2. Iran war updates: 3 ships explode in Hormuz as Iran claims downed US drones
+## 1. Sailors killed and oil spills mount as Iran war engulfs Hormuz
 - ソース: Al Jazeera Iran
-- URL: https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz
+- URL: https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz
+
+## 2. Iran says oil tanker ablaze after sea mine collision in Hormuz
+- ソース: Al Jazeera Iran
+- URL: https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz
 
 ## 3. Iran war updates: Iraqi armed group claims Kuwait drone attack
 - ソース: Al Jazeera Iran
