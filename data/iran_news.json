@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "Al Jazeera Iran",
     "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz",
@@ -9,7 +9,7 @@
     "summary": "Sailors killed and oil spills mount as Iran war engulfs Hormuz"
   },
   {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "Al Jazeera Iran",
     "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz",
@@ -18,7 +18,25 @@
     "summary": "Iran says oil tanker ablaze after sea mine collision in Hormuz"
   },
   {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
+    "source": "Al Jazeera Iran",
+    "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
+    "category": "ホルムズ海峡",
+    "importance": 4,
+    "summary": "Iran warns Seoul over expanding naval operations near Strait of Hormuz"
+  },
+  {
+    "date": "2026-12-30",
+    "source": "Al Jazeera Iran",
+    "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+    "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+    "category": "ホルムズ海峡",
+    "importance": 4,
+    "summary": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz"
+  },
+  {
+    "date": "2026-12-30",
     "source": "Al Jazeera Iran",
     "title": "Iran war updates: Trump boasts US in ‘total control’ of Hormuz",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone",
@@ -27,21 +45,21 @@
     "summary": "Iran war updates: Trump boasts US in ‘total control’ of Hormuz"
   },
   {
-    "date": "2026-12-29",
-    "source": "Al Jazeera Middle East",
-    "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz",
+    "date": "2026-12-30",
+    "source": "Al Jazeera Iran",
+    "title": "UK marine authority reports strike on tanker in Strait of Hormuz in Oman",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?update=5285993",
     "category": "ホルムズ海峡",
     "importance": 4,
-    "summary": "Al Jazeera visits a cafe overlooking the battle for Hormuz"
+    "summary": "UK marine authority reports strike on tanker in Strait of Hormuz in Oman"
   },
   {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "Al Jazeera Iran",
-    "title": "How is Iran exporting oil despite the US naval blockade?",
-    "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
-    "category": "市場",
-    "importance": 2,
-    "summary": "How is Iran exporting oil despite the US naval blockade?"
+    "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+    "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace"
   }
 ]
