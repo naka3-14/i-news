@@ -1,15 +1,6 @@
 [
   {
-    "date": "2026-12-31",
-    "source": "Al Jazeera Iran",
-    "title": "More tankers ablaze in Strait of Hormuz as Trump weighs new Iran strikes",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "More tankers ablaze in Strait of Hormuz as Trump weighs new Iran strikes"
-  },
-  {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "Al Jazeera Iran",
     "title": "Why Iran has warned South Korea over naval operations near Hormuz",
     "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
@@ -18,7 +9,7 @@
     "summary": "Why Iran has warned South Korea over naval operations near Hormuz"
   },
   {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "Al Jazeera Iran",
     "title": "CENTCOM touts US air power as aid to ships transiting Hormuz",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?update=5292657",
@@ -27,7 +18,7 @@
     "summary": "CENTCOM touts US air power as aid to ships transiting Hormuz"
   },
   {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "Al Jazeera Iran",
     "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
     "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
@@ -36,30 +27,21 @@
     "summary": "Iran warns Seoul over expanding naval operations near Strait of Hormuz"
   },
   {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "Al Jazeera Iran",
-    "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-    "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz"
-  },
-  {
-    "date": "2026-12-31",
-    "source": "Al Jazeera Iran",
-    "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-    "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace",
+    "title": "Iran war updates: Araghchi warns any US attack threatens the entire region",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
     "category": "軍事",
     "importance": 3,
-    "summary": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace"
+    "summary": "Iran war updates: Araghchi warns any US attack threatens the entire region"
   },
   {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "source": "Al Jazeera Iran",
-    "title": "US warns of increased threat of Houthi attacks, Iranian efforts to target officials",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?update=5289106",
-    "category": "軍事",
-    "importance": 3,
-    "summary": "US warns of increased threat of Houthi attacks, Iranian efforts to target officials"
+    "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+    "category": "市場",
+    "importance": 2,
+    "summary": "Oil prices spike after reports Trump considering new strikes on Iran"
   }
 ]
