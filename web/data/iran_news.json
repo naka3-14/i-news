@@ -1,6 +1,6 @@
 [
   {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "source": "Al Jazeera Iran",
     "title": "Why Iran has warned South Korea over naval operations near Hormuz",
     "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
@@ -9,25 +9,25 @@
     "summary": "Why Iran has warned South Korea over naval operations near Hormuz"
   },
   {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "source": "Al Jazeera Iran",
-    "title": "CENTCOM touts US air power as aid to ships transiting Hormuz",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?update=5292657",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "CENTCOM touts US air power as aid to ships transiting Hormuz"
+    "title": "Iran fires missiles after new joint US-Israeli attack",
+    "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "Iran fires missiles after new joint US-Israeli attack"
   },
   {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "source": "Al Jazeera Iran",
-    "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
-    "category": "ホルムズ海峡",
-    "importance": 4,
-    "summary": "Iran warns Seoul over expanding naval operations near Strait of Hormuz"
+    "title": "Iran to host foreign ministers of five nations for regional security talks",
+    "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks",
+    "category": "外交",
+    "importance": 3,
+    "summary": "Iran to host foreign ministers of five nations for regional security talks"
   },
   {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "source": "Al Jazeera Iran",
     "title": "Iran war updates: Araghchi warns any US attack threatens the entire region",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
@@ -36,7 +36,16 @@
     "summary": "Iran war updates: Araghchi warns any US attack threatens the entire region"
   },
   {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
+    "source": "Al Jazeera Middle East",
+    "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes",
+    "category": "軍事",
+    "importance": 3,
+    "summary": "Iran fires missiles at Israel in retaliation to US-Israeli strikes"
+  },
+  {
+    "date": "2027-01-02",
     "source": "Al Jazeera Iran",
     "title": "Oil prices spike after reports Trump considering new strikes on Iran",
     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
